@@ -1,6 +1,7 @@
 # Chatbot de Gestión de Vacaciones - TPI Organización Empresarial
 
 ## Alumna
+
 * **Nombre:** María de los Milagros Luggren
 * **Carrera:** Tecnicatura Universitaria en Programación (UTN)
 * **Comisión:** 12
