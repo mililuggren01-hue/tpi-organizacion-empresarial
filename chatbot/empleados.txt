@@ -1,0 +1,5 @@
+1001;Milagros Luggren;13
+1002;Ezequiel Brites;3
+1003;Emili Ruiz;22
+1004;Jose Fernandez;8
+1005;Liliana Gomez;18
